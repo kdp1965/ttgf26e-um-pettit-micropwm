@@ -81,8 +81,8 @@ module tt_um_wokwi_481793265415286785(
   wire net68 = 1'b0;
   wire net69 = 1'b1;
   wire net70;
-  wire net71;
-  wire net72 = 1'b0;
+  wire net71 = 1'b0;
+  wire net72;
   wire net73;
   wire net74;
   wire net75;
@@ -94,8 +94,8 @@ module tt_um_wokwi_481793265415286785(
   wire net81;
   wire net82;
   wire net83;
-  wire net84;
-  wire net85 = 1'b0;
+  wire net84 = 1'b0;
+  wire net85;
   wire net86;
   wire net87;
   wire net88;
@@ -110,8 +110,8 @@ module tt_um_wokwi_481793265415286785(
   wire net97;
   wire net98;
   wire net99;
-  wire net100;
-  wire net101 = 1'b0;
+  wire net100 = 1'b0;
+  wire net101;
   wire net102;
   wire net103;
   wire net104;
@@ -120,8 +120,8 @@ module tt_um_wokwi_481793265415286785(
   wire net107;
   wire net108;
   wire net109;
-  wire net110;
-  wire net111 = 1'b0;
+  wire net110 = 1'b0;
+  wire net111;
   wire net112;
   wire net113;
   wire net114;
@@ -174,8 +174,8 @@ module tt_um_wokwi_481793265415286785(
   wire net161;
   wire net162;
   wire net163;
-  wire net164;
-  wire net165 = 1'b1;
+  wire net164 = 1'b1;
+  wire net165;
   wire net166;
   wire net167;
   wire net168;
@@ -183,8 +183,8 @@ module tt_um_wokwi_481793265415286785(
   wire net170;
   wire net171;
   wire net172;
-  wire net173;
-  wire net174 = 1'b0;
+  wire net173 = 1'b0;
+  wire net174;
   wire net175;
   wire net176;
   wire net177;
@@ -199,10 +199,6 @@ module tt_um_wokwi_481793265415286785(
   wire net186;
   wire net187;
   wire net188;
-  wire net189;
-  wire net190;
-  wire net191;
-  wire net192;
 
   assign uo_out[0] = net11;
   assign uo_out[1] = net12;
@@ -405,739 +401,718 @@ module tt_um_wokwi_481793265415286785(
   );
   or_cell and148 (
     .a (net23),
-    .b (net70),
+    .b (net5),
     .out (net64)
   );
   dffsr_cell flop127 (
-    .d (net71),
+    .d (net70),
     .clk (net1),
     .s (net23),
-    .r (net72),
-    .q (net73),
+    .r (net71),
+    .q (net72),
     .notq ()
   );
   mux_cell mux119 (
-    .a (net73),
-    .b (net74),
+    .a (net72),
+    .b (net73),
     .sel (net56),
-    .out (net71)
+    .out (net70)
   );
   dffsr_cell flop128 (
-    .d (net75),
+    .d (net74),
     .clk (net1),
     .s (net23),
-    .r (net72),
-    .q (net74),
+    .r (net71),
+    .q (net73),
     .notq ()
   );
   mux_cell mux120 (
-    .a (net74),
-    .b (net76),
+    .a (net73),
+    .b (net75),
     .sel (net56),
-    .out (net75)
+    .out (net74)
   );
   dffsr_cell flop129 (
-    .d (net77),
+    .d (net76),
     .clk (net1),
     .s (net23),
-    .r (net72),
-    .q (net76),
+    .r (net71),
+    .q (net75),
     .notq ()
   );
   mux_cell mux121 (
-    .a (net76),
-    .b (net78),
+    .a (net75),
+    .b (net77),
     .sel (net56),
-    .out (net77)
+    .out (net76)
   );
   dffr_cell flop154 (
-    .d (net79),
+    .d (net78),
     .clk (net1),
     .r (net23),
-    .q (net78),
+    .q (net77),
     .notq ()
   );
   mux_cell mux122 (
-    .a (net78),
-    .b (net80),
+    .a (net77),
+    .b (net79),
     .sel (net56),
-    .out (net79)
+    .out (net78)
   );
   dffr_cell flop155 (
-    .d (net81),
+    .d (net80),
     .clk (net1),
     .r (net23),
-    .q (net80),
+    .q (net79),
     .notq ()
   );
   mux_cell mux123 (
-    .a (net80),
-    .b (net82),
+    .a (net79),
+    .b (net81),
     .sel (net56),
-    .out (net81)
+    .out (net80)
   );
   dffr_cell flop156 (
-    .d (net83),
+    .d (net82),
     .clk (net1),
     .r (net23),
-    .q (net82),
+    .q (net81),
     .notq ()
   );
   mux_cell mux124 (
-    .a (net82),
+    .a (net81),
     .b (net3),
     .sel (net56),
-    .out (net83)
+    .out (net82)
   );
   dffsr_cell flop159 (
-    .d (net84),
+    .d (net83),
     .clk (net1),
     .s (net23),
-    .r (net85),
-    .q (net86),
+    .r (net84),
+    .q (net85),
     .notq ()
   );
   mux_cell mux151 (
-    .a (net86),
-    .b (net87),
+    .a (net85),
+    .b (net86),
     .sel (net56),
-    .out (net84)
+    .out (net83)
   );
   dffr_cell flop160 (
-    .d (net88),
+    .d (net87),
     .clk (net1),
     .r (net23),
-    .q (net87),
+    .q (net86),
     .notq ()
   );
   mux_cell mux152 (
-    .a (net87),
-    .b (net89),
+    .a (net86),
+    .b (net88),
     .sel (net56),
-    .out (net88)
+    .out (net87)
   );
   dffr_cell flop161 (
-    .d (net90),
+    .d (net89),
     .clk (net1),
     .r (net23),
-    .q (net89),
+    .q (net88),
     .notq ()
   );
   mux_cell mux153 (
-    .a (net89),
-    .b (net91),
+    .a (net88),
+    .b (net90),
     .sel (net56),
-    .out (net90)
+    .out (net89)
   );
   dffr_cell flop162 (
-    .d (net92),
+    .d (net91),
     .clk (net1),
     .r (net23),
-    .q (net91),
+    .q (net90),
     .notq ()
   );
   mux_cell mux154 (
-    .a (net91),
-    .b (net93),
+    .a (net90),
+    .b (net92),
     .sel (net56),
-    .out (net92)
+    .out (net91)
   );
   dffr_cell flop163 (
-    .d (net94),
+    .d (net93),
     .clk (net1),
     .r (net23),
-    .q (net93),
+    .q (net92),
     .notq ()
   );
   mux_cell mux155 (
-    .a (net93),
-    .b (net95),
+    .a (net92),
+    .b (net94),
     .sel (net56),
-    .out (net94)
+    .out (net93)
   );
   dffr_cell flop164 (
-    .d (net96),
+    .d (net95),
     .clk (net1),
     .r (net23),
-    .q (net95),
+    .q (net94),
     .notq ()
   );
   mux_cell mux156 (
-    .a (net95),
-    .b (net73),
+    .a (net94),
+    .b (net72),
     .sel (net56),
-    .out (net96)
+    .out (net95)
   );
   dffr_cell flop167 (
-    .d (net97),
+    .d (net96),
     .clk (net1),
     .r (net23),
-    .q (net98),
+    .q (net97),
     .notq ()
   );
   mux_cell mux159 (
-    .a (net98),
-    .b (net99),
+    .a (net97),
+    .b (net98),
     .sel (net56),
-    .out (net97)
+    .out (net96)
   );
   dffsr_cell flop168 (
-    .d (net100),
+    .d (net99),
     .clk (net1),
     .s (net23),
-    .r (net101),
-    .q (net99),
+    .r (net100),
+    .q (net98),
     .notq ()
   );
   mux_cell mux160 (
-    .a (net99),
-    .b (net102),
+    .a (net98),
+    .b (net101),
     .sel (net56),
-    .out (net100)
+    .out (net99)
   );
   dffr_cell flop169 (
-    .d (net103),
+    .d (net102),
     .clk (net1),
     .r (net23),
-    .q (net102),
+    .q (net101),
     .notq ()
   );
   mux_cell mux161 (
-    .a (net102),
-    .b (net104),
+    .a (net101),
+    .b (net103),
     .sel (net56),
-    .out (net103)
+    .out (net102)
   );
   dffr_cell flop170 (
-    .d (net105),
+    .d (net104),
     .clk (net1),
     .r (net23),
-    .q (net104),
+    .q (net103),
     .notq ()
   );
   mux_cell mux162 (
-    .a (net104),
-    .b (net106),
+    .a (net103),
+    .b (net105),
     .sel (net56),
-    .out (net105)
+    .out (net104)
   );
   dffr_cell flop171 (
-    .d (net107),
+    .d (net106),
     .clk (net1),
     .r (net23),
-    .q (net106),
+    .q (net105),
     .notq ()
   );
   mux_cell mux163 (
-    .a (net106),
-    .b (net108),
+    .a (net105),
+    .b (net107),
     .sel (net56),
-    .out (net107)
+    .out (net106)
   );
   dffr_cell flop172 (
-    .d (net109),
+    .d (net108),
     .clk (net1),
     .r (net23),
-    .q (net108),
+    .q (net107),
     .notq ()
   );
   mux_cell mux164 (
-    .a (net108),
-    .b (net86),
+    .a (net107),
+    .b (net85),
     .sel (net56),
-    .out (net109)
+    .out (net108)
   );
   dffsr_cell flop175 (
-    .d (net110),
+    .d (net109),
     .clk (net1),
     .s (net23),
-    .r (net111),
-    .q (net112),
+    .r (net110),
+    .q (net111),
     .notq ()
   );
   mux_cell mux167 (
-    .a (net112),
-    .b (net113),
+    .a (net111),
+    .b (net112),
     .sel (net56),
-    .out (net110)
+    .out (net109)
   );
   dffsr_cell flop176 (
-    .d (net114),
+    .d (net113),
     .clk (net1),
     .s (net23),
-    .r (net111),
-    .q (net113),
+    .r (net110),
+    .q (net112),
     .notq ()
   );
   mux_cell mux168 (
-    .a (net113),
-    .b (net115),
+    .a (net112),
+    .b (net114),
     .sel (net56),
-    .out (net114)
+    .out (net113)
   );
   dffr_cell flop177 (
-    .d (net116),
+    .d (net115),
     .clk (net1),
     .r (net23),
-    .q (net115),
+    .q (net114),
     .notq ()
   );
   mux_cell mux169 (
-    .a (net115),
-    .b (net117),
+    .a (net114),
+    .b (net116),
     .sel (net56),
-    .out (net116)
+    .out (net115)
   );
   dffr_cell flop178 (
-    .d (net118),
+    .d (net117),
     .clk (net1),
     .r (net23),
-    .q (net117),
+    .q (net116),
     .notq ()
   );
   mux_cell mux170 (
-    .a (net117),
-    .b (net119),
+    .a (net116),
+    .b (net118),
     .sel (net56),
-    .out (net118)
+    .out (net117)
   );
   dffr_cell flop179 (
-    .d (net120),
+    .d (net119),
     .clk (net1),
     .r (net23),
-    .q (net119),
+    .q (net118),
     .notq ()
   );
   mux_cell mux171 (
-    .a (net119),
-    .b (net121),
+    .a (net118),
+    .b (net120),
     .sel (net56),
-    .out (net120)
+    .out (net119)
   );
   dffr_cell flop180 (
-    .d (net122),
+    .d (net121),
     .clk (net1),
     .r (net23),
-    .q (net121),
+    .q (net120),
     .notq ()
   );
   mux_cell mux172 (
-    .a (net121),
-    .b (net98),
+    .a (net120),
+    .b (net97),
     .sel (net56),
-    .out (net122)
+    .out (net121)
   );
   xor_cell xor9 (
-    .a (net82),
+    .a (net81),
     .b (net24),
-    .out (net123)
+    .out (net122)
   );
   xor_cell xor10 (
-    .a (net80),
+    .a (net79),
     .b (net29),
-    .out (net124)
+    .out (net123)
   );
   xor_cell xor11 (
-    .a (net78),
+    .a (net77),
     .b (net34),
-    .out (net125)
+    .out (net124)
   );
   xor_cell xor12 (
-    .a (net76),
+    .a (net75),
     .b (net39),
-    .out (net126)
+    .out (net125)
   );
   xor_cell xor13 (
-    .a (net74),
+    .a (net73),
     .b (net44),
-    .out (net127)
+    .out (net126)
   );
   xor_cell xor14 (
-    .a (net73),
+    .a (net72),
     .b (net49),
-    .out (net128)
+    .out (net127)
   );
   xor_cell xor17 (
-    .a (net95),
+    .a (net94),
     .b (net24),
-    .out (net129)
+    .out (net128)
   );
   xor_cell xor18 (
-    .a (net93),
+    .a (net92),
     .b (net29),
-    .out (net130)
+    .out (net129)
   );
   xor_cell xor19 (
-    .a (net91),
+    .a (net90),
     .b (net34),
-    .out (net131)
+    .out (net130)
   );
   xor_cell xor20 (
-    .a (net89),
+    .a (net88),
     .b (net39),
-    .out (net132)
+    .out (net131)
   );
   xor_cell xor21 (
-    .a (net87),
+    .a (net86),
     .b (net44),
-    .out (net133)
+    .out (net132)
   );
   xor_cell xor22 (
-    .a (net86),
+    .a (net85),
     .b (net49),
-    .out (net134)
+    .out (net133)
   );
   xor_cell xor25 (
-    .a (net108),
+    .a (net107),
     .b (net24),
-    .out (net135)
+    .out (net134)
   );
   xor_cell xor26 (
-    .a (net106),
+    .a (net105),
     .b (net29),
-    .out (net136)
+    .out (net135)
   );
   xor_cell xor27 (
-    .a (net104),
+    .a (net103),
     .b (net34),
-    .out (net137)
+    .out (net136)
   );
   xor_cell xor28 (
-    .a (net102),
+    .a (net101),
     .b (net39),
-    .out (net138)
+    .out (net137)
   );
   xor_cell xor29 (
-    .a (net99),
+    .a (net98),
     .b (net44),
-    .out (net139)
+    .out (net138)
   );
   xor_cell xor30 (
-    .a (net98),
+    .a (net97),
     .b (net49),
-    .out (net140)
+    .out (net139)
   );
   xor_cell xor33 (
-    .a (net121),
+    .a (net120),
     .b (net24),
-    .out (net141)
+    .out (net140)
   );
   xor_cell xor34 (
-    .a (net119),
+    .a (net118),
     .b (net29),
-    .out (net142)
+    .out (net141)
   );
   xor_cell xor35 (
-    .a (net117),
+    .a (net116),
     .b (net34),
-    .out (net143)
+    .out (net142)
   );
   xor_cell xor36 (
-    .a (net115),
+    .a (net114),
     .b (net39),
-    .out (net144)
+    .out (net143)
   );
   xor_cell xor37 (
-    .a (net113),
+    .a (net112),
     .b (net44),
-    .out (net145)
+    .out (net144)
   );
   xor_cell xor38 (
-    .a (net112),
+    .a (net111),
     .b (net49),
-    .out (net146)
+    .out (net145)
   );
   nand_cell nand87 (
-    .a (net147),
-    .b (net148),
+    .a (net146),
+    .b (net147),
     .out (net67)
   );
   and_cell and149 (
-    .a (net149),
-    .b (net150),
-    .out (net151)
-  );
-  and_cell and150 (
-    .a (net152),
-    .b (net153),
-    .out (net149)
-  );
-  nor_cell nor1 (
-    .a (net123),
-    .b (net124),
-    .out (net152)
-  );
-  nor_cell nor2 (
-    .a (net125),
-    .b (net126),
-    .out (net153)
-  );
-  nor_cell nor3 (
-    .a (net127),
-    .b (net128),
+    .a (net148),
+    .b (net149),
     .out (net150)
   );
+  and_cell and150 (
+    .a (net151),
+    .b (net152),
+    .out (net148)
+  );
+  nor_cell nor1 (
+    .a (net122),
+    .b (net123),
+    .out (net151)
+  );
+  nor_cell nor2 (
+    .a (net124),
+    .b (net125),
+    .out (net152)
+  );
+  nor_cell nor3 (
+    .a (net126),
+    .b (net127),
+    .out (net149)
+  );
   and_cell and151 (
-    .a (net154),
-    .b (net155),
-    .out (net156)
-  );
-  nor_cell nor4 (
-    .a (net129),
-    .b (net130),
-    .out (net154)
-  );
-  nor_cell nor5 (
-    .a (net131),
-    .b (net132),
+    .a (net153),
+    .b (net154),
     .out (net155)
   );
+  nor_cell nor4 (
+    .a (net128),
+    .b (net129),
+    .out (net153)
+  );
+  nor_cell nor5 (
+    .a (net130),
+    .b (net131),
+    .out (net154)
+  );
   nor_cell nor6 (
-    .a (net133),
-    .b (net134),
-    .out (net157)
+    .a (net132),
+    .b (net133),
+    .out (net156)
   );
   not_cell not6 (
-    .in (net151),
-    .out (net158)
+    .in (net150),
+    .out (net157)
   );
   nand_cell nand88 (
-    .a (net156),
-    .b (net157),
+    .a (net155),
+    .b (net156),
     .out (net62)
   );
   nor_cell nor7 (
-    .a (net135),
-    .b (net136),
-    .out (net159)
+    .a (net134),
+    .b (net135),
+    .out (net158)
   );
   nor_cell nor8 (
-    .a (net137),
-    .b (net138),
-    .out (net160)
+    .a (net136),
+    .b (net137),
+    .out (net159)
   );
   nor_cell nor9 (
-    .a (net139),
-    .b (net140),
-    .out (net161)
+    .a (net138),
+    .b (net139),
+    .out (net160)
   );
   and_cell and152 (
-    .a (net159),
-    .b (net160),
-    .out (net162)
+    .a (net158),
+    .b (net159),
+    .out (net161)
   );
   and_cell and153 (
-    .a (net162),
-    .b (net161),
+    .a (net161),
+    .b (net160),
     .out (net65)
   );
   nor_cell nor10 (
-    .a (net141),
-    .b (net142),
-    .out (net163)
+    .a (net140),
+    .b (net141),
+    .out (net162)
   );
   nor_cell nor11 (
-    .a (net143),
-    .b (net144),
-    .out (net164)
+    .a (net142),
+    .b (net143),
+    .out (net163)
   );
   nor_cell nor12 (
-    .a (net145),
-    .b (net146),
-    .out (net148)
-  );
-  and_cell and154 (
-    .a (net163),
-    .b (net164),
+    .a (net144),
+    .b (net145),
     .out (net147)
   );
+  and_cell and154 (
+    .a (net162),
+    .b (net163),
+    .out (net146)
+  );
   and_cell and155 (
-    .a (net158),
+    .a (net157),
     .b (net26),
-    .out (net166)
+    .out (net165)
   );
   not_cell not7 (
     .in (net5),
-    .out (net167)
+    .out (net166)
   );
   nor_cell nor13 (
-    .a (net168),
+    .a (net167),
     .b (net25),
     .out (net13)
   );
   nor_cell nor14 (
-    .a (net168),
+    .a (net167),
     .b (net30),
     .out (net14)
   );
   nor_cell nor15 (
-    .a (net168),
+    .a (net167),
     .b (net35),
     .out (net15)
   );
   nor_cell nor16 (
-    .a (net168),
+    .a (net167),
     .b (net40),
     .out (net16)
   );
   nor_cell nor17 (
-    .a (net169),
+    .a (net168),
     .b (net45),
-    .out (net170)
+    .out (net169)
   );
   nor_cell nor18 (
-    .a (net171),
+    .a (net170),
     .b (net50),
-    .out (net172)
+    .out (net171)
   );
   not_cell not8 (
     .in (net6),
-    .out (net168)
+    .out (net167)
   );
   not_cell not9 (
     .in (net7),
-    .out (net173)
+    .out (net172)
   );
   or_cell or52 (
-    .a (net172),
-    .b (net175),
+    .a (net171),
+    .b (net174),
     .out (net18)
   );
   or_cell or53 (
-    .a (net170),
-    .b (net176),
+    .a (net169),
+    .b (net175),
     .out (net17)
   );
   or_cell or54 (
-    .a (net168),
+    .a (net167),
     .b (net7),
-    .out (net169)
+    .out (net168)
   );
   nor_cell nor19 (
-    .a (net177),
+    .a (net176),
     .b (net12),
-    .out (net175)
+    .out (net174)
   );
   nor_cell nor20 (
     .a (net11),
-    .b (net173),
-    .out (net176)
+    .b (net172),
+    .out (net175)
   );
   not_cell not10 (
     .in (net8),
-    .out (net177)
+    .out (net176)
   );
   or_cell or55 (
-    .a (net168),
+    .a (net167),
     .b (net8),
-    .out (net171)
+    .out (net170)
   );
   dffr_cell flop182 (
-    .d (net178),
+    .d (net177),
     .clk (net1),
     .r (net23),
-    .q (net179),
+    .q (net178),
     .notq ()
   );
   and_cell and156 (
     .a (net10),
-    .b (net151),
-    .out (net180)
+    .b (net150),
+    .out (net179)
   );
   and_cell and157 (
-    .a (net167),
-    .b (net181),
+    .a (net166),
+    .b (net180),
     .out (net26)
   );
   nor_cell nor21 (
-    .a (net178),
-    .b (net179),
-    .out (net181)
+    .a (net177),
+    .b (net178),
+    .out (net180)
   );
   or_cell or56 (
-    .a (net182),
-    .b (net166),
-    .out (net183)
+    .a (net181),
+    .b (net165),
+    .out (net182)
   );
   not_cell not11 (
-    .in (net181),
-    .out (net182)
+    .in (net180),
+    .out (net181)
   );
   dffr_cell flop183 (
     .d (net9),
     .clk (net1),
     .r (net23),
-    .q (net184),
+    .q (net183),
     .notq ()
   );
   dffr_cell flop184 (
-    .d (net184),
+    .d (net183),
     .clk (net1),
     .r (net23),
     .q (),
-    .notq (net185)
+    .notq (net184)
   );
   and_cell and158 (
-    .a (net184),
-    .b (net185),
-    .out (net186)
+    .a (net183),
+    .b (net184),
+    .out (net185)
   );
   and_cell and159 (
-    .a (net187),
-    .b (net180),
-    .out (net178)
+    .a (net186),
+    .b (net179),
+    .out (net177)
   );
   not_cell not12 (
-    .in (net186),
-    .out (net187)
+    .in (net185),
+    .out (net186)
   );
   not_cell not13 (
-    .in (net186),
-    .out (net188)
+    .in (net185),
+    .out (net187)
   );
   and_cell and160 (
-    .a (net188),
-    .b (net183),
+    .a (net187),
+    .b (net182),
     .out (net53)
   );
   or_cell or57 (
     .a (net60),
-    .b (net186),
+    .b (net185),
     .out (net61)
   );
   and_cell and162 (
-    .a (net189),
-    .b (net151),
+    .a (net188),
+    .b (net150),
     .out (net59)
   );
   not_cell not14 (
     .in (net10),
-    .out (net189)
+    .out (net188)
   );
   or_cell or58 (
     .a (net5),
     .b (net23),
     .out (net58)
-  );
-  dffr_cell flop185 (
-    .d (net178),
-    .clk (net190),
-    .r (net23),
-    .q (net191),
-    .notq ()
-  );
-  not_cell not15 (
-    .in (net1),
-    .out (net190)
-  );
-  or_cell or59 (
-    .a (net191),
-    .b (net5),
-    .out (net192)
-  );
-  or_cell or60 (
-    .a (net192),
-    .b (net23),
-    .out (net70)
   );
 endmodule

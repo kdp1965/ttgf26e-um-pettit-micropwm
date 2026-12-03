@@ -37,8 +37,10 @@ limited to 5 or 4 bits (31 or 15) in that mode.
 
 ### One-shot mode
 
-With ONESHOT (ui_in[7]) HIGH the counter does not restart at the FREQUENCY count: it halts there,
-and PWM1 is held LOW while it is halted.  A rising edge on TRIGGER (ui_in[6], sampled by the clock)
+With ONESHOT (ui_in[7]) HIGH the counter does not restart at the FREQUENCY count: it halts there.
+PWM1 is not forced LOW by the halt: it goes LOW at PWM1_LOW_CNT, so that count must be reached
+before the counter halts (PWM1_LOW_CNT no higher than FREQUENCY, and above PWM1_HIGH_CNT) or PWM1
+stays HIGH while the counter is halted.  A rising edge on TRIGGER (ui_in[6], sampled by the clock)
 clears the counter AND sets PWM0 HIGH, two clocks after the edge.  The counter then runs once more
 to FREQUENCY: PWM0 goes LOW at PWM0_LOW_CNT, PWM1 goes HIGH and LOW at its two counts, and the
 counter halts again.  Each trigger therefore gives one pulse on each output.  A trigger while the
