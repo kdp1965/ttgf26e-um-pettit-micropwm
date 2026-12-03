@@ -200,6 +200,8 @@ module tt_um_wokwi_481793265415286785(
   wire net187;
   wire net188;
   wire net189;
+  wire net190;
+  wire net191;
 
   assign uo_out[0] = net11;
   assign uo_out[1] = net12;
@@ -1051,73 +1053,84 @@ module tt_um_wokwi_481793265415286785(
     .out (net26)
   );
   nor_cell nor21 (
-    .a (net178),
+    .a (net182),
     .b (net179),
     .out (net181)
   );
   or_cell or56 (
-    .a (net182),
+    .a (net183),
     .b (net166),
-    .out (net183)
+    .out (net184)
   );
   not_cell not11 (
     .in (net181),
-    .out (net182)
+    .out (net183)
   );
   dffr_cell flop183 (
     .d (net9),
     .clk (net1),
     .r (net23),
-    .q (net184),
+    .q (net185),
     .notq ()
   );
   dffr_cell flop184 (
-    .d (net184),
+    .d (net185),
     .clk (net1),
     .r (net23),
     .q (),
-    .notq (net185)
+    .notq (net186)
   );
   and_cell and158 (
-    .a (net184),
-    .b (net185),
-    .out (net186)
+    .a (net185),
+    .b (net186),
+    .out (net187)
   );
   and_cell and159 (
-    .a (net187),
+    .a (net188),
     .b (net180),
     .out (net178)
   );
   not_cell not12 (
-    .in (net186),
-    .out (net187)
-  );
-  not_cell not13 (
-    .in (net186),
+    .in (net187),
     .out (net188)
   );
+  not_cell not13 (
+    .in (net187),
+    .out (net189)
+  );
   and_cell and160 (
-    .a (net188),
-    .b (net183),
+    .a (net189),
+    .b (net184),
     .out (net53)
   );
   or_cell or57 (
     .a (net60),
-    .b (net186),
+    .b (net187),
     .out (net61)
   );
   and_cell and162 (
-    .a (net189),
+    .a (net190),
     .b (net151),
     .out (net59)
   );
   not_cell not14 (
     .in (net10),
-    .out (net189)
+    .out (net190)
   );
   or_cell or58 (
     .a (net5),
     .b (net23),
     .out (net58)
+  );
+  dffr_cell flop185 (
+    .d (net178),
+    .clk (net191),
+    .r (net23),
+    .q (net182),
+    .notq ()
+  );
+  not_cell not15 (
+    .in (net1),
+    .out (net191)
   );
 endmodule
